@@ -1,23 +1,29 @@
 {
   "name": "splitbite",
   "version": "1.0.0",
-  "description": "SplitBite - Food expense-sharing application",
+  "description": "SplitBite - Food expense-sharing application with Dark & Light Mode and Real-Time Group Chat",
   "main": "server.js",
   "scripts": {
     "frontend": "vite",
     "backend": "node server.js",
     "build": "vite build",
-    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "test": "node test_verification.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@reduxjs/toolkit": "^2.13.0",
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
+    "react-redux": "^9.3.0",
+    "react-router-dom": "^7.18.4",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
     "sqlite3": "^6.0.1"
   },
   "devDependencies": {
